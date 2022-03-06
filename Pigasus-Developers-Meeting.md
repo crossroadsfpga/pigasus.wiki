@@ -1,0 +1,55 @@
+To support the growth of the Pigasus project, we are running a monthly "Pigasus Developers Meeting" on the first Thursday of every month at 1:30PM. Meeting invitations and agendas will be announced on the Pigasus Mailing List which you can sign up for here: https://justinesherry.com/mailman/listinfo/pigasus_crossroadsfpga.org
+
+General Outline of a Developer’s Meeting:
+
+* Quick Welcome from Justine and James
+* Brief Updates from Pigasus Projects
+* Big Updates from 1-2 Pigasus Projects
+
+_Structure: Conversational! Interruptions welcome!_
+
+**How to join the Pigasus Mailing list:** http://mail.pigasus-ids.org
+**Pigasus Repository and News**: http://www.pigasus-ids.org
+
+# Upcoming Meetings
+* April 7, 2022:  Randy Chow, U Toronto -- FPGA Virtualization
+* May 5, 2022: Moein Khazraee, MIT -- Shire Project
+
+# Past Agendas
+## February 3, 2022, 1:30PM Eastern
+
+* Welcome 
+* Brief Updates (2-3 minutes per project, at most one slide but preferably none)
+* SurgeProtector (Nirav Atre, CMU)
+
+## February 3, 2022, 1:30PM Eastern
+
+* Welcome 
+* Brief Updates (2-3 minutes per project, at most one slide but preferably none)
+* GRAPEFRUIT + Pigasus (Tommy Tracy, UVa)
+
+## December 2, 2021, 1:30PM Eastern
+[WATCH VIDEO RECORDING HERE](https://cmu.zoom.us/rec/share/0ROOXtLqi_zNMxcmgw_cWBWy7HB9YFBoaZKMvWDG8sZ3v13VqTzxQnM_eCJBDB4.gesCNqRJDgO4Bf4m)
+Passcode: @bfKc2Yg
+
+* Welcome 
+* Brief Updates (2-3 minutes per project, at most one slide but preferably none)
+* Fluid Programming Framework (Siddharth Sahay, CMU)
+
+## November 4, 2021, 1:30PM Eastern
+
+[WATCH VIDEO RECORDING HERE](https://cmu.zoom.us/rec/share/lbN5Sze1qs_MiNA3T3cYq7fNS8t8WSCRDGus6eG3CEISUs4TFZpuYCHA5gOiFwjL.vl4n_MnaSqycAWnt)
+Passcode: 6zq#1vx%
+
+* Welcome from Justine and James
+* Brief Updates (2-3 minutes per project, at most one slide but preferably none)
+    * SurgeProtector (Nirav Atre, CMU)
+    * GRAPEFRUIT + Pigasus (Tommy Tracy, UVa)
+    * PORC (Minya Rancic, CMU)
+    * Pigasus VNF (Randy Ewing Chow, UofT)
+* Pigasus 2.0 Announcement (Zhipeng Zhao, CMU and Microsoft)
+
+### How to get Pigasus 2.0:
+* http://www.pigasus-ids.org
+* Pigasus 2.0 is now committed to the _<span style="text-decoration:underline;">main</span>_ branch of the Pigasus repository.
+* A snapshot of the older version of Pigasus is available on the _<span style="text-decoration:underline;">legacy</span>_ branch of the Pigasus repository.
