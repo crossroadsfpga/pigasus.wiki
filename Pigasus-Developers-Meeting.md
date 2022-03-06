@@ -9,6 +9,7 @@ General Outline of a Developer’s Meeting:
 _Structure: Conversational! Interruptions welcome!_
 
 **How to join the Pigasus Mailing list:** http://mail.pigasus-ids.org
+
 **Pigasus Repository and News**: http://www.pigasus-ids.org
 
 # Upcoming Meetings
