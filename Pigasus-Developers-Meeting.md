@@ -17,7 +17,7 @@ _Structure: Conversational! Interruptions welcome!_
 * May 5, 2022: Moein Khazraee, MIT -- Shire Project
 
 # Past Agendas
-## February 3, 2022, 1:30PM Eastern
+## March 3, 2022, 1:30PM Eastern
 
 * Welcome 
 * Brief Updates (2-3 minutes per project, at most one slide but preferably none)
