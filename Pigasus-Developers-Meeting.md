@@ -1,4 +1,4 @@
-To support the growth of the Pigasus project, we are running a monthly "Pigasus Developers Meeting" on the first Thursday of every month at 1:30PM. Meeting invitations and agendas will be announced on the Pigasus Mailing List which you can sign up for here: https://justinesherry.com/mailman/listinfo/pigasus_crossroadsfpga.org
+To support the growth of the Pigasus project, we are running a monthly "Pigasus Developers Meeting" on the first Thursday of every month at 1:30PM. Meeting invitations and agendas will be announced on the Pigasus Mailing List which you can sign up for here: http://mail.pigasus-ids.org
 
 General Outline of a Developer’s Meeting:
 
@@ -18,7 +18,7 @@ _Structure: Conversational! Interruptions welcome!_
 
 # Past Agendas
 ## March 3, 2022, 1:30PM Eastern
-
+[WATCH VIDEO RECORDING HERE](https://scs.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=01f47b67-a6d1-458c-be2a-ae4d015918cd)
 * Welcome 
 * Brief Updates (2-3 minutes per project, at most one slide but preferably none)
 * SurgeProtector (Nirav Atre, CMU)
