@@ -13,32 +13,30 @@ _Structure: Conversational! Interruptions welcome!_
 **Pigasus Repository and News**: http://www.pigasus-ids.org
 
 # Upcoming Meetings
-* April 7, 2022:  Randy Chow, U Toronto -- FPGA Virtualization
-* May 5, 2022: Moein Khazraee, MIT -- Shire Project
+September 1, 2022 -- Summer Updates and Welcome Back!
 
-# Past Agendas
+# Past Meetings
+## May 5, 2022
+Moein Khazraee, MIT -- Shire Project
+[WATCH RECORDING HERE](https://scs.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=fdf40b79-9183-463e-a86d-ae8c0138cb6d&start=670)
+
+## April 7, 2022
+Randy Chow, U Toronto -- FPGA Virtualization
+[WATCH RECORDING HERE](https://scs.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=b99fb6e2-6361-4a6c-a70a-ae70014263cc&start=1500)
+
 ## March 3, 2022, 1:30PM Eastern
-[WATCH VIDEO RECORDING HERE](https://scs.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=01f47b67-a6d1-458c-be2a-ae4d015918cd)
-* Welcome 
-* Brief Updates (2-3 minutes per project, at most one slide but preferably none)
-* SurgeProtector (Nirav Atre, CMU)
+SurgeProtector (Nirav Atre, CMU)
+[WATCH RECORDING HERE](https://scs.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=01f47b67-a6d1-458c-be2a-ae4d015918cd)
 
-## February 3, 2022, 1:30PM Eastern
+## February 3, 2022
+GRAPEFRUIT + Pigasus (Tommy Tracy, UVa)
 
-* Welcome 
-* Brief Updates (2-3 minutes per project, at most one slide but preferably none)
-* GRAPEFRUIT + Pigasus (Tommy Tracy, UVa)
-
-## December 2, 2021, 1:30PM Eastern
+## December 2, 2021
+Fluid Programming Framework (Siddharth Sahay, CMU)
 [WATCH VIDEO RECORDING HERE](https://cmu.zoom.us/rec/share/0ROOXtLqi_zNMxcmgw_cWBWy7HB9YFBoaZKMvWDG8sZ3v13VqTzxQnM_eCJBDB4.gesCNqRJDgO4Bf4m)
 Passcode: @bfKc2Yg
 
-* Welcome 
-* Brief Updates (2-3 minutes per project, at most one slide but preferably none)
-* Fluid Programming Framework (Siddharth Sahay, CMU)
-
-## November 4, 2021, 1:30PM Eastern
-
+## November 4, 2021
 [WATCH VIDEO RECORDING HERE](https://cmu.zoom.us/rec/share/lbN5Sze1qs_MiNA3T3cYq7fNS8t8WSCRDGus6eG3CEISUs4TFZpuYCHA5gOiFwjL.vl4n_MnaSqycAWnt)
 Passcode: 6zq#1vx%
 
