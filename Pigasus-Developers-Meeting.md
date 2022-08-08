@@ -13,7 +13,15 @@ _Structure: Conversational! Interruptions welcome!_
 **Pigasus Repository and News**: http://www.pigasus-ids.org
 
 # Upcoming Meetings
-September 1, 2022 -- Summer Updates and Welcome Back!
+Sept 1: Gerry Wan, Stanford -- Retina
+October 6: Jian Chen, Alibaba -- Fidas 
+November 3: Margarida Ferreira, CMU -- JetStream 
+December 1: Juan Camilo Vega, Toronto -- FFShark
+[Jan 5 -- Skip]
+Feb 2 -- Available
+March 2 -- Available
+April 6 -- Available
+May 4 -- Available
 
 # Past Meetings
 ## May 5, 2022
