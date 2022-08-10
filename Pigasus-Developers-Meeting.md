@@ -5,7 +5,6 @@ General Outline of a Developer’s Meeting:
 * Quick Welcome from Justine and James
 * Brief Updates from Pigasus Projects
 * Big Updates from 1-2 Pigasus Projects
-* TESTING....1...2....3 SG
 
 _Structure: Conversational! Interruptions welcome!_
 
