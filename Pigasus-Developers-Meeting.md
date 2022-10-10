@@ -27,7 +27,7 @@ _Structure: Conversational! Interruptions welcome!_
 
 ## October 6, 2022
 Jian Chen, Alibaba -- Fidas
-[WATCH RECORDING HERE] (https://scs.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=346ce094-6044-46f6-b658-af260138e52a)
+[WATCH RECORDING HERE](https://scs.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=346ce094-6044-46f6-b658-af260138e52a)
 
 ## May 5, 2022
 Moein Khazraee, MIT -- Shire Project
