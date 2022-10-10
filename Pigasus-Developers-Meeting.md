@@ -24,6 +24,11 @@ _Structure: Conversational! Interruptions welcome!_
 * May 4 -- Available
 
 # Past Meetings
+
+## October 6, 2022
+Jian Chen, Alibaba -- Fidas
+[WATCH RECORDING HERE] (https://scs.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=346ce094-6044-46f6-b658-af260138e52a)
+
 ## May 5, 2022
 Moein Khazraee, MIT -- Shire Project
 [WATCH RECORDING HERE](https://scs.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=fdf40b79-9183-463e-a86d-ae8c0138cb6d&start=670)
