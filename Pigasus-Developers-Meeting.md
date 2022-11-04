@@ -20,7 +20,7 @@ _Structure: Conversational! Interruptions welcome!_
 * [Jan 5 -- Skip]
 * Feb 2 -- Available
 * March 2 -- Available
-* April 6 -- Available
+* April: Nirav Atre, CMU -- BBQ
 * May 4 -- Available
 
 # Past Meetings
