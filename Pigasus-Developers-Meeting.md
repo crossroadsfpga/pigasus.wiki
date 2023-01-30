@@ -18,8 +18,8 @@ _Structure: Conversational! Interruptions welcome!_
 * November 3: Margarida Ferreira, CMU -- JetStream 
 * December 1: Juan Camilo Vega, Toronto -- FFShark
 * [Jan 5 -- Skip]
-* Feb 2 -- Available
-* March 2 -- Available
+* [Feb 2 -- Skip]
+* March 16 -- Available
 * April: Nirav Atre, CMU -- BBQ
 * May 4 -- Available
 
