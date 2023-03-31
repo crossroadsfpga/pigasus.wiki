@@ -19,7 +19,8 @@ _Structure: Conversational! Interruptions welcome!_
 * December 1: Juan Camilo Vega, Toronto -- FFShark
 * [Jan 5 -- Skip]
 * [Feb 2 -- Skip]
-* March 16 -- Justine Sherry, CMU -- Re-envisioning generic server architectures for I/O-driven compute [EuroP4 Keynote Encore]
+* [Mar 16 -- Skip]
+* April 6: Justine Sherry, CMU -- Re-envisioning generic server architectures for I/O-driven compute [EuroP4 Keynote Encore]
 * April: Nirav Atre, CMU -- BBQ
 * May 4 -- Available
 
